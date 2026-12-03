@@ -1,0 +1,53 @@
+services:
+  - type: web
+    name: elite-center-admin
+    runtime: static
+    rootDir: admin-panel
+    buildCommand: node build.mjs
+    staticPublishPath: ./dist
+    envVars:
+      - key: API_BASE_URL
+        value: https://elite-center-server.onrender.com
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Content-Security-Policy
+        value: default-src 'self'; connect-src 'self' https:; style-src 'self'; script-src 'self'; img-src 'self' data:; base-uri 'none'; frame-ancestors 'none'; form-action 'self'
+  - type: web
+    name: elite-center-server
+    runtime: node
+    region: frankfurt
+    plan: starter
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    disk:
+      name: elite-center-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 24.12.0
+      - key: API_PORT
+        value: "10000"
+      - key: API_HOST
+        value: 0.0.0.0
+      - key: ELITE_DATA_DIR
+        value: /var/data
+      - key: TRUST_PROXY
+        value: "true"
+      - key: CORS_ORIGINS
+        value: https://elite-center-admin.onrender.com
+      - key: ADMIN_ACCESS_CODE
+        sync: false
+      - key: FIREBASE_PROJECT_ID
+        sync: false
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false

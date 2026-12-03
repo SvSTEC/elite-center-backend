@@ -1,0 +1,29 @@
+{
+  "configVersion": 1,
+  "environment": "production",
+  "appVersionPolicy": {
+    "minimumVersion": "1.0.0",
+    "recommendedVersion": "1.0.0"
+  },
+  "apiBaseUrl": "https://elite-center-server.onrender.com",
+  "firebase": {
+    "projectId": "",
+    "apiKey": "",
+    "appId": "",
+    "messagingSenderId": "",
+    "storageBucket": ""
+  },
+  "google": {
+    "serverClientId": ""
+  },
+  "features": {
+    "studentLogin": true,
+    "teacherLogin": true,
+    "notifications": true
+  },
+  "cachePolicy": {
+    "ttlSeconds": 300,
+    "maxStaleSeconds": 2592000
+  },
+  "maintenanceMode": false
+}

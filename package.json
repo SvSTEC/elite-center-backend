@@ -1,0 +1,22 @@
+{
+  "name": "elite-center",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "scripts": {
+    "start": "node server/start.js",
+    "admin:build": "node admin-panel/build.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.1.1",
+    "exceljs": "^4.4.0",
+    "firebase-admin": "^14.5.1"
+  },
+  "devDependencies": {
+    "oxlint": "^1.81.0"
+  }
+}

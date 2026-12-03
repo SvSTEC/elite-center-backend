@@ -1,0 +1,8 @@
+/*
+  Cache-Control: public, max-age=60, stale-while-revalidate=300
+  X-Content-Type-Options: nosniff
+
+/config.json
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=60, stale-while-revalidate=300
+  X-Content-Type-Options: nosniff

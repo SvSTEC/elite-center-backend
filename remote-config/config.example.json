@@ -1,0 +1,29 @@
+{
+  "configVersion": 1,
+  "environment": "production",
+  "appVersionPolicy": {
+    "minimumVersion": "1.0.0",
+    "recommendedVersion": "1.0.0"
+  },
+  "apiBaseUrl": "https://your-api.example.com",
+  "firebase": {
+    "projectId": "replace-with-firebase-project-id",
+    "apiKey": "replace-with-firebase-api-key",
+    "appId": "replace-with-firebase-app-id",
+    "messagingSenderId": "replace-with-messaging-sender-id",
+    "storageBucket": "replace-with-storage-bucket"
+  },
+  "google": {
+    "serverClientId": "replace-with-web-oauth-client-id.apps.googleusercontent.com"
+  },
+  "features": {
+    "studentLogin": true,
+    "teacherLogin": true,
+    "notifications": true
+  },
+  "cachePolicy": {
+    "ttlSeconds": 300,
+    "maxStaleSeconds": 2592000
+  },
+  "maintenanceMode": false
+}

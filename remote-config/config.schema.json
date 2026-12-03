@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Elite Centre remote configuration",
+  "type": "object",
+  "required": ["configVersion", "environment", "apiBaseUrl", "firebase", "google", "features", "cachePolicy", "maintenanceMode"],
+  "properties": {
+    "configVersion": { "type": "integer", "minimum": 1 },
+    "environment": { "type": "string", "enum": ["production", "staging", "development"] },
+    "appVersionPolicy": { "type": "object" },
+    "apiBaseUrl": { "type": "string", "format": "uri" },
+    "firebase": {
+      "type": "object",
+      "required": ["projectId", "apiKey", "appId", "messagingSenderId", "storageBucket"],
+      "properties": {
+        "projectId": { "type": "string" },
+        "apiKey": { "type": "string" },
+        "appId": { "type": "string" },
+        "messagingSenderId": { "type": "string" },
+        "storageBucket": { "type": "string" }
+      }
+    },
+    "google": {
+      "type": "object",
+      "required": ["serverClientId"],
+      "properties": { "serverClientId": { "type": "string" } }
+    },
+    "features": {
+      "type": "object",
+      "required": ["studentLogin", "teacherLogin", "notifications"],
+      "properties": {
+        "studentLogin": { "type": "boolean" },
+        "teacherLogin": { "type": "boolean" },
+        "notifications": { "type": "boolean" }
+      }
+    },
+    "cachePolicy": {
+      "type": "object",
+      "required": ["ttlSeconds", "maxStaleSeconds"],
+      "properties": {
+        "ttlSeconds": { "type": "integer", "minimum": 30 },
+        "maxStaleSeconds": { "type": "integer", "minimum": 300 }
+      }
+    },
+    "maintenanceMode": { "type": "boolean" }
+  },
+  "additionalProperties": true
+}

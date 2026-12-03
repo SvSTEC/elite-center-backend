@@ -1,0 +1,31 @@
+{
+  "courses": [
+    {
+      "id": "bio-2026",
+      "title": "مراجعة علوم الحياة للبكالوريا العلمي",
+      "category": "علمي",
+      "level": "بكالوريا علمي",
+      "summary": "جلسات مراجعة مكثفة مع أسئلة وأجوبة وتطبيقات على المنهج.",
+      "videoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+      "teacher": "أ. يوسف النجار"
+    },
+    {
+      "id": "lit-2026",
+      "title": "مراجعة الأدب واللغة للبكالوريا الأدبي",
+      "category": "أدبي",
+      "level": "بكالوريا أدبي",
+      "summary": "تعليم نصوصي وتفسير وتدرب على أسئلة الفهم والتحليل.",
+      "videoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm",
+      "teacher": "أ. ليلى الخطيب"
+    },
+    {
+      "id": "math-2026",
+      "title": "رياضيات أساسي للبكالوريا",
+      "category": "مقترح عام",
+      "level": "بكالوريا",
+      "summary": "أوراق تدريب، حلول خطوة بخطوة، ومراجعة تطبيقية للامتحانات.",
+      "videoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+      "teacher": "أ. رنا القاسم"
+    }
+  ]
+}
